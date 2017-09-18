@@ -78,4 +78,4 @@ column name     data type	details
 
 * rating	        integer	        not null
 
-* review	        string	        not null
+* body	        string	        not null
