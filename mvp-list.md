@@ -35,10 +35,17 @@ User can view the reviews that are given to the spot by the previous tenant
 User can also give reviews to a spot after use
 
 
+
 Requirements:
+
 Spots
+
 Bookings
+
 Spots search (by location & availability) & Google Maps on search
+
 Reviews
+
 Bonus: Messaging
+
 Bonus: User/host profiles
