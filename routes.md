@@ -9,7 +9,7 @@ POST /api/users - signup
 ## Spots
 
 ```
-GET /api/spots - view all spots
+GET /api/spots - view all spots (also serialize the reviews)
 GET /api/spots/:id - gets a specific spot (also serialize booking dates)
 ```
 
