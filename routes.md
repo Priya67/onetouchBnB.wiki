@@ -20,3 +20,9 @@ GET /api/bookings - to get current user's bookings
 POST /api/bookings
 DELETE /api/bookings/:id (optional)
 ```
+
+## Reviews
+
+```
+GET /api/reviews (fetch all of the reviews on the current user's properties)
+```
