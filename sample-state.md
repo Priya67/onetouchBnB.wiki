@@ -16,36 +16,28 @@
     errors: [],  
 
   },
-
-  spots: {
-
+  reviews: {
     1: {
-
-      id: 1,
-
-      description: “Brand new place,
-
-      price: “150$",
-
-      location: "San Francisco"
-
-      rating: 5,
-
-	images-url: “url"
-
-      reviews: {
-
         id: 1
 
         guest: “Priya",
 
         message: “best place"
+    },
+  },
+  spots: {
+    1: {
+      id: 1,
+      description: “Brand new place",
+      price: 150,
+      location: "San Francisco"
+      rating: 5,
+      images-url: “url",
+      reviews: [1, 2...],
 
-      }
+    },
 
-    }
-
-    2 : {
+    2: {
 
       id: 2,
 
@@ -80,6 +72,8 @@
       id: 1,
 
       name: “Romie",
+      spot_id: 1,
+      user_id: 2,
 
       location: “Santa Monica",
 
