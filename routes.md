@@ -1,17 +1,22 @@
 ## Users
 
-	GET /api/users - login
-
-	POST /api/users - signup
-
+```
+POST /api/session - login
+DELETE /api/session - logout
+POST /api/users - signup
+```
 
 ## Spots
 
-	GET /api/spots - view all spots
-
-	POST /api/spot/:id
-
+```
+GET /api/spots - view all spots
+GET /api/spots/:id - gets a specific spot (also serialize booking dates)
+```
 
 ## Bookings
 
-	GET /api/bookings - to view all bookings
+```
+GET /api/bookings - to get current user's bookings
+POST /api/bookings
+DELETE /api/bookings/:id (optional)
+```
