@@ -17,7 +17,7 @@ GET /api/spots/:id - gets a specific spot (also serialize booking dates)
 
 ```
 GET /api/bookings - to get current user's bookings
-POST /api/bookings
+POST /api/bookings - to create a booking and list it with all current user's bookings
 DELETE /api/bookings/:id (optional)
 ```
 
