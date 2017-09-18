@@ -6,7 +6,8 @@
       username: “Tom”,
       email: “tom@gmail.com"
     },
-    errors: [],  
+    errors: {
+    login: ["Incorrect username/ password combination"],
   },
   reviews: {
     1: {
