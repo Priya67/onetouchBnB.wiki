@@ -1,5 +1,7 @@
 OneTouchBnB, a AirBnb clone, is a web application to rent apartments online across the globe.
 
+## Desired Functionality
+
 New account creation, login, and guest/demo login
 
 A production README
@@ -34,9 +36,7 @@ User can view the reviews that are given to the spot by the previous tenant
 
 User can also give reviews to a spot after use
 
-
-
-Requirements:
+## MVP Feature Requirements
 
 Spots
 
