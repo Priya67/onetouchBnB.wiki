@@ -40,7 +40,7 @@
 
       ii) SpotShowContainer + SpotShow
 
-        - Route: /#/spots/:SpotId
+        - Route: /#/spots/:spotId
 
         - Components:
 
@@ -81,4 +81,3 @@
         - Bookings
 
         - Booking Detail
-
