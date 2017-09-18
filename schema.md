@@ -30,21 +30,15 @@ column name     data type	 details
 
 
 ## BOOKINGS
-
+````
 column name	data type	 details
-
-* id	        integer	         not null, primary key
-
-* user_id	        integer	         not null, foreign key
-
-* spot_id	        integer	         not null, foreign key
-
-* start_date	date	         not null
-
-* end_date	date	         not null
-
-* guest_number	integer	         not null
-
+id	        integer	         not null, primary key
+user_id	        integer	         not null, foreign key
+spot_id	        integer	         not null, foreign key
+start_date	date	         not null
+end_date	date	         not null
+guest_number	integer	         not null
+````
 
 
 ## REVIEWS
