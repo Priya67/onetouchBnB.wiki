@@ -7,7 +7,7 @@
       email: “tom@gmail.com"
     },
     errors: {
-    login: ["Incorrect username/ password combination"],
+    login: ["Incorrect username/ password combination"]
   },
   reviews: {
     1: {
@@ -29,7 +29,7 @@
       location: "San Francisco"
       rating: 5,
       images-url: “img-4"
-      reviews: [1, 2...]
+      reviews: [1, 2...],
     },
     2: {
       id: 2,
@@ -38,7 +38,7 @@
       location: "San Francisco"
       rating: 5,
       images-url: “img-1"
-      reviews: [1, 2...]
+      reviews: [1, 2...],
     }
   },
   bookings: {
