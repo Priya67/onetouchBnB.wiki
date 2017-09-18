@@ -14,6 +14,11 @@
         guest: “Priya",
         message: “best place"
     },
+    2: {
+        id: 2,
+        guest: "Twinkle",
+        message: "Have a good time."
+    },
   },
   spots: {
     1: {
@@ -22,21 +27,17 @@
       price: 150,
       location: "San Francisco",
       rating: 5,
-      images-url: “url",
+      images-url: “img-4",
       reviews: [1, 2...]
     },
     2: {
       id: 2,
       description: “Close to union city",
-      price: “200$",
+      price: 200,
       location: "San Francisco",
       rating: 5,
-      images-url: “img-1"
-      reviews: {
-        id: 2,
-        author: “Andy",
-        body: “Good accommodation"
-      }
+      images-url: “img-1",
+      reviews: [1, 2...]
     }
   },
   bookings: {
