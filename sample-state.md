@@ -4,7 +4,7 @@
     currentUser: {
       id: 1,
       username: “Tom”,
-      email: “tom@gmail.com",
+      email: “tom@gmail.com"
     },
     errors: [],  
   },
@@ -12,7 +12,7 @@
     1: {
         id: 1,
         guest: “Priya",
-        message: “best place",
+        message: “best place"
     },
   },
   spots: {
@@ -23,7 +23,7 @@
       location: "San Francisco",
       rating: 5,
       images-url: “url",
-      reviews: [1, 2...],
+      reviews: [1, 2...]
     },
     2: {
       id: 2,
@@ -31,11 +31,11 @@
       price: “200$",
       location: "San Francisco",
       rating: 5,
-      images-url: “img-1",
+      images-url: “img-1"
       reviews: {
         id: 2,
         author: “Andy",
-        body: “Good accommodation",
+        body: “Good accommodation"
       }
     }
   },
@@ -49,7 +49,7 @@
       rating: 4.8,
       description: “Good place to stay."
       from: 1/10/2016,
-      to: 7/10/2016,
+      to: 7/10/2016
     }
   }
 }
