@@ -15,6 +15,7 @@ session_token	string	         not null, indexed, unique
 ````
 column name     data type	 details
 id	        integer	         not null, primary key
+headline        string           not null
 description	string	         not null
 location	string	         not null
 image_url	datetime	 not null
