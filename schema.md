@@ -18,15 +18,15 @@ id	        integer	         not null, primary key
 headline        string           not null
 description	string	         not null
 location	string	         not null
-image_url	datetime	 not null
-rating	        datetime	 not null
-number of beds	string 	         not null
+img_url 	string   	 not null
+rating	        integer
+number_of_beds	string 	         not null
 user_id	        integer	         not null, foreign_key
 price		integer          not null
-roomType	string	         not null
+room_type	string	         not null
 cancellations	string	         not null
-House rules	string	         not null
-reviews	        string	         not null
+house_rules	string
+reviews	        string
 ````
 
 
