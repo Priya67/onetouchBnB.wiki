@@ -25,8 +25,8 @@ OneTouchBnB, a AirBnb clone, is a web application to rent apartments online acro
 ````
 * Spots
 * Bookings
-* Spots search (by location & availability) & Google Maps on search
-* Reviews
+* Spots search (by location) & Google Maps on search
+* *Reviews*
 * Bonus: Messaging
 * Bonus: User/host profiles
 ````
