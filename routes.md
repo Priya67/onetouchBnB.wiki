@@ -4,6 +4,7 @@
 POST /api/session - login
 DELETE /api/session - logout
 POST /api/users - signup
+GET /api/users - show
 ```
 
 ## Spots
@@ -24,5 +25,6 @@ DELETE /api/bookings/:id - delete a specific booking (optional)
 ## Reviews
 
 ```
-GET /api/reviews (fetch all of the reviews on the current user's properties)
+GET /api/reviews - fetch all of the reviews on the current user's properties
+POST /api/reviews - create a review
 ```
